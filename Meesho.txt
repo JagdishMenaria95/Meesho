@@ -1,0 +1,12 @@
+1. Search Button - com.meesho.supply:id/query_edit_text
+2. Text - Kids Cloths
+3. suggesatio listed item Xpath - //android.widget.TextView[@resource-id="com.meesho.supply:id/list_item_title" and @text="kids clothes"]
+4. 0-5 Years Collection Card ID - https://images.meesho.com/images/widgets/LZRLC/bzhmy.jpg
+   0-5 Years Collection Card Xpath - //android.view.View[@content-desc="https://images.meesho.com/images/widgets/LZRLC/bzhmy.jpg"]
+5. Filter Button ID - com.meesho.supply:id/all_filters_button
+   Filter Button Xpath - //android.widget.LinearLayout[@resource-id="com.meesho.supply:id/all_filters_button"]
+6. Filter heading section ID - //android.widget.HorizontalScrollView[@resource-id="com.meesho.supply:id/tab_layout"]/android.widget.LinearLayout
+7. Category Filter - Jeans Xpath - (//androidx.recyclerview.widget.RecyclerView[@resource-id="com.meesho.supply:id/list_filter_values_recycler_view"]/android.widget.LinearLayout[@resource-id="com.meesho.supply:id/filter2_value_checkbox"])[4]
+8. Category Filter -> Tshirt Xpath - (//androidx.recyclerview.widget.RecyclerView[@resource-id="com.meesho.supply:id/list_filter_values_recycler_view"]/android.widget.LinearLayout[@resource-id="com.meesho.supply:id/filter2_value_checkbox"])[9]
+9. Color Filter ID - Color
+   Color Filter Xpath - //android.widget.LinearLayout[@content-desc="Color"]
