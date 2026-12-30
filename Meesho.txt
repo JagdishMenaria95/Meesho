@@ -10,3 +10,8 @@
 8. Category Filter -> Tshirt Xpath - (//androidx.recyclerview.widget.RecyclerView[@resource-id="com.meesho.supply:id/list_filter_values_recycler_view"]/android.widget.LinearLayout[@resource-id="com.meesho.supply:id/filter2_value_checkbox"])[9]
 9. Color Filter ID - Color
    Color Filter Xpath - //android.widget.LinearLayout[@content-desc="Color"]
+
+   //android.widget.CheckBox[@resource-id="com.meesho.supply:id/filter_checkbox" and @text="Jeans"]
+
+   com.meesho.supply:id/filter2_value_checkbox
+   com.zilloutapp.merchant.dev

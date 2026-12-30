@@ -1,0 +1,3 @@
+Username Xpath - //android.widget.ScrollView/android.widget.EditText[1]
+Password Xpath - //android.widget.ScrollView/android.widget.EditText[2]
+Login Button Xpath - //dz1/android.view.View/android.view.View/android.view.View/android.view.View[2]/android.widget.Button

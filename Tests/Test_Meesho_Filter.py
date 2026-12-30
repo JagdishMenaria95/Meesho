@@ -37,7 +37,7 @@ def xp(expression):
 
 SEARCH = (AppiumBy.ID, f"{PACKAGE}:id/query_edit_text")
 SUGGESTION = xp(SUGGESTION_XPATH)
-CARD = xp(f'//*[@content-desc="{CARD_ID}" or @resource-id="{CARD_ID}"]')
+# CARD = xp(f'//*[@content-desc="{CARD_ID}" or @resource-id="{CARD_ID}"]')
 FILTERS = (AppiumBy.ID, f"{PACKAGE}:id/all_filters_button")
 JEANS = JEANS_XPATH
 TSHIRT = TSHIRTS_XPATH
@@ -80,7 +80,7 @@ def main():
         tap("Search", SEARCH)
         find(SEARCH).send_keys(SEARCH_TEXT)
         tap("Suggesation", SUGGESTION)
-        tap("0-5 Years card", CARD)
+        # tap("0-5 Years card", CARD)
         tap("Filters", FILTERS)
         tap("Jeans", JEANS)
         scroll_and_tap("T-Shirts", TSHIRT)
